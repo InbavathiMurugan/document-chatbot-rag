@@ -90,8 +90,8 @@ document-chatbot-rag/
 
 ### 1. Clone Repository
 
-git clone https://github.com/your-username/enterprise-document-chatbot-rag.git
-cd enterprise-document-chatbot-rag
+git clone https://github.com/InbavathiMurugan/document-chatbot-rag.git
+cd document-chatbot-rag
 
 
 ### 2. Create Virtual Environment
